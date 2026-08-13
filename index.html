@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1500">            
+                <span>Zhyrus</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100"><a href="#home">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"><a href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300"><a href="#skills">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400"><a href="#services">Services</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500"><a href="#contact">Contact</a></div>
+        </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>       
+        </div>
+        <div class="dropdown">
+            <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            <a href="#home" onclick="cancel()">Home</a>
+            <a href="#about" onclick="cancel()">About</a>
+            <a href="#skills" onclick="cancel()">Skills</a>
+            <a href="#services" onclick="cancel()">Services</a>
+            <a href="#contact" onclick="cancel()">Contact</a>
+        </div>
+    </nav>
+    <!-- Home Section -->
+    <section id="home">
+        <div class="main-container">
+            <div class="image">
+                <img src="img.jpg" alt="Portfolio Image">
+            </div>
+            <div class="content">
+                <h1>Hey, I'm <span>Zhyrus</span></h1>
+                <div class="typewriter">
+                     I'm a <span class="typewriter-text"></span>
+                </div>
+                <p>College student in Tarlac State University. Major in Bachelor of Science in Information Systems.</p>
+                
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+                <div class="btn">
+                    <button>Hire me</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section Start -->
+  <!-- About Section Start -->
+<section class="about" id="about">
+    <div class="content">
+
+        <div class="title" data-aos="fade-up">
+            <span>About Me</span>
+        </div>
+
+        <div class="about-details">
+            <div class="left" data-aos="fade-right">
+            <div class="image">
+                    <img src="img.jpg" alt="Portfolio Image">
+                </div>
+            </div>
+
+            <div class="right" data-aos="fade-left">
+                <div class="topic">Zhyrus A.</div>
+                <p>
+                    I am an aspiring Web Developer and Bachelor of Science
+                    in Information System student at Tarlac State University.
+                    I have a deep passion for transforming creative ideas
+                    into clean, functional, and responsive websites.
+                    Combining my technical skills in front-end development
+                    with an eye for modern design aesthetics, I love building
+                    digital experiences that are both user-friendly and impactful.
+                    When I’m not coding, you can usually find me analyzing
+                    strategy in competitive video games.
+                </p>
+                <div class="button">
+                    <button>Download CV</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>     
+<!-- My Skills Section Start -->
+<section class="skills" id="skills">
+    <div class="content">
+
+        <div class="title" data-aos="fade-up">
+            <span>My Skills</span>
+        </div>
+
+        <div class="skills-details">
+
+            <!-- Left Side -->
+            <div class="text" data-aos="fade-right">
+                <div class="topic">Skill Reflects Our Knowledge</div>
+
+                <p>
+                    Building functional web modules with up-to-date technologies.
+                </p>
+
+                <div class="experience">
+                    <div class="Num">2</div>
+                    <div class="exp">
+                        Months of <br>
+                        Experience
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="boxes" data-aos="fade-left">
+
+                <div class="box">
+                    <div class="topic">HTML</div>
+                    <div class="per">20%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">CSS</div>
+                    <div class="per">20%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">JavaScript</div>
+                    <div class="per">20%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">PHP</div>
+                    <div class="per">20%</div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- My Services Section Start -->
+    <section class="services" id="services">
+        <div class="content">
+            <div class="title" data-aos="fade-up">
+                <span>My Services</span>
+            </div>
+            <div class="boxes">
+                <div class="box" data-aos="fade-up">
+                    <div class="icon"><i class="fas fa-desktop"></i></div>
+                    <div class="topic">Web Development</div>
+                    <p>Creating clean layouts and responsive user interfaces.</p>
+                </div>
+                <div class="box">
+                    <div class="icon"><i class="fas fa-paint-brush"></i></div>
+                    <div class="topic">Graphic Design</div>
+                    <p>Designing modern vector brand elements and graphics.</p>
+                </div>
+                <div class="box">
+                    <div class="icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="topic">Digital Marketing</div>
+                    <p>Optimizing web presence across digital target streams.</p>
+                </div>
+                <div class="box">
+                    <div class="icon"><i class="fab fa-android"></i></div>
+                    <div class="topic">Icon Design</div>
+                    <p>Custom vector iconography assets for digital apps.</p>
+                </div>
+                <div class="box">
+                    <div class="icon"><i class="fas fa-camera-retro"></i></div>
+                    <div class="topic">Photography</div>
+                    <p>High-resolution asset captures and media color treatments.</p>
+                </div>
+                <div class="box">
+                    <div class="icon"><i class="fas fa-tablet-alt"></i></div>
+                    <div class="topic">Apps Development</div>
+                    <p>Structuring hybrid web software logic scripts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me Section Start -->
+    <section class="contact" id="contact">
+        <div class="content">
+            <div class="title" data-aos="fade-up">
+            <span>Contact Me</span>
+        </div>
+            <div class="text" data-aos="fade-up">
+                <div class="topic">Have Any Project?</div>
+                <p>Feel free to reach out for collaborations, web inquiries, or script builds.</p>
+                <div class="button">
+                    <button>Let's Chat</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section Start -->
+    <footer>
+        <div class="footer-content">
+            <span class="text">Created By <a href="#">Zhyrus</a> © 2026 All Rights Reserved</span>
+        </div>
+    </footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>    
+    <!-- Consolidated JavaScript Engines -->
+<script>
+    const words = [
+        "College Student",
+        "Web Developer",
+        "Information Systems Major"
+    ];
+
+    let wordIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function typeEffect() {
+        const targetElement = document.querySelector(".typewriter-text");
+
+        if (!targetElement) return;
+
+        const currentWord = words[wordIndex];
+
+        if (isDeleting) {
+            charIndex--;
+        } else {
+            charIndex++;
+        }
+
+        targetElement.textContent = currentWord.substring(0, charIndex);
+
+        let typeSpeed = isDeleting ? 50 : 100;
+
+        if (!isDeleting && charIndex >= currentWord.length) {
+            typeSpeed = 2000;
+            isDeleting = true;
+        } 
+        else if (isDeleting && charIndex <= 0) {
+            isDeleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            typeSpeed = 500;
+        }
+
+        setTimeout(typeEffect, typeSpeed);
+    }
+
+    function hamburg() {
+        const navbarDropdown = document.querySelector(".dropdown");
+
+        if (navbarDropdown) {
+            navbarDropdown.style.transform = "translateY(0)";
+        }
+    }
+
+    function cancel() {
+        const navbarDropdown = document.querySelector(".dropdown");
+
+        if (navbarDropdown) {
+            navbarDropdown.style.transform = "translateY(-500px)";
+        }
+    }
+
+    AOS.init({
+        duration: 1000,
+        once: false,
+        offset: 100,
+    });
+    // Start typewriter after the page has loaded
+    document.addEventListener("DOMContentLoaded", function () {
+        typeEffect();
+    });
+</script>
+
+</body>
+</html>
